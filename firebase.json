@@ -1,0 +1,10 @@
+{
+  "hosting": {
+    "public": "dist/skillink",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ]
+  }
+}
